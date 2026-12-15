@@ -185,7 +185,7 @@ Non-emergency→ Score ~10   ← served last
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/aabha40/SwiftAid.git
+git clone https://github.com/SOUMYASINGHHH/Swift_Aid.git
 cd SwiftAid
 cp .env.example .env      # fill in your values
 npm install
