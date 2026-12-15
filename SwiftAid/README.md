@@ -9,9 +9,6 @@
 
 [![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-swift--aid--pi.vercel.app-e94560?style=for-the-badge)](https://swift-aid-pi.vercel.app)
 [![Backend](https://img.shields.io/badge/🔧%20API-Render-8b5cf6?style=for-the-badge)](https://swiftaid-klqt.onrender.com/health)
-[![GitHub](https://img.shields.io/badge/GitHub-aabha40%2FSwiftAid-24292e?style=for-the-badge&logo=github)](https://github.com/aabha40/SwiftAid)
-[![CI](https://github.com/aabha40/SwiftAid/actions/workflows/ci.yml/badge.svg)](https://github.com/aabha40/SwiftAid/actions/workflows/ci.yml)
-
 ![Node.js](https://img.shields.io/badge/Node.js-20.x-339933?style=flat-square&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-18.x-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -331,12 +328,10 @@ docker-compose up --build
 ## 👩‍💻 Author
 
 **Aabha Shukla**
-- 🎓 B.Tech CS-AI, Banasthali Vidyapith (CGPA: 9.18)
-- 💼 Salesforce Intern
-- 🔬 CDAC Research Intern 
-- 💻 200+ LeetCode problems
-- 📧 aabhashukla7534@gmail.com
-- 🔗 [LinkedIn](https://linkedin.com/in/aabha-shukla)
+- 🎓 B.Tech CSE, Banasthali Vidyapith (CGPA: 9.24)
+- 💻 LeetCode problems
+- 📧 soumyasinghlg@gmail.com
+
 - 🐙 [GitHub](https://github.com/aabha40)
 
 ---
