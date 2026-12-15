@@ -327,12 +327,12 @@ docker-compose up --build
 
 ## 👩‍💻 Author
 
-**Aabha Shukla**
+**Soumya Singh**
 - 🎓 B.Tech CSE, Banasthali Vidyapith (CGPA: 9.24)
 - 💻 LeetCode problems
 - 📧 soumyasinghlg@gmail.com
 
-- 🐙 [GitHub](https://github.com/aabha40)
+
 
 ---
 
